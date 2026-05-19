@@ -1,0 +1,17 @@
+[
+  "function issue(bytes32 certId, bytes32 subjectHash, address initialOwner) external",
+  "function revoke(bytes32 certId) external",
+  "function transfer(bytes32 certId, address newOwner) external",
+  "function verify(bytes32 certId, bytes32 subjectHash) external view returns (bool valid, uint8 status, address issuer, address owner, uint64 issuedAt, uint64 revokedAt)",
+  "function getCertificate(bytes32 certId) external view returns (tuple(address issuer, address owner, bytes32 subjectHash, uint8 status, uint64 issuedAt, uint64 revokedAt) cert)",
+  "function pause() external",
+  "function unpause() external",
+  "function ISSUER_ROLE() external view returns (bytes32)",
+  "function DEFAULT_ADMIN_ROLE() external view returns (bytes32)",
+  "function hasRole(bytes32 role, address account) external view returns (bool)",
+  "function grantRole(bytes32 role, address account) external",
+  "function revokeRole(bytes32 role, address account) external",
+  "event CertificateIssued(bytes32 indexed certId, address indexed issuer, address indexed initialOwner, bytes32 subjectHash, uint64 issuedAt)",
+  "event CertificateRevoked(bytes32 indexed certId, address indexed revokedBy, uint64 revokedAt)",
+  "event CertificateTransferred(bytes32 indexed certId, address indexed from, address indexed to, uint64 at)"
+]

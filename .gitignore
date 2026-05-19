@@ -1,0 +1,61 @@
+# Dependencies
+node_modules
+frontend/node_modules
+
+# Secrets — NEVER commit
+.env
+.env.*
+keys.env
+frontend/.env
+frontend/.env.*
+
+# AI tooling traces
+.claude/
+.cursor/
+.aider*
+.continue/
+.codeium/
+
+# Hardhat artefacts
+/cache
+/artifacts
+/typechain
+/typechain-types
+/coverage
+/coverage.json
+gas-report.txt
+compiled.json
+
+# Hardhat Ignition default folder for deployments against a local node
+ignition/deployments/chain-31337
+
+# Build output
+frontend/dist
+frontend/.vite
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Personal — drafts and other people's work, never push
+DISSO STUF/
+dissertation/
+disso-private/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Word temp files
+~$*
